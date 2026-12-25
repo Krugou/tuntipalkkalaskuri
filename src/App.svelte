@@ -453,8 +453,10 @@
             <div class="relative">
               <span
                 class="absolute inset-y-0 left-3 flex items-center text-slate-500 dark:text-slate-400"
-                aria-hidden="true">€</span
+                aria-hidden="true"
               >
+                €
+              </span>
               <input
                 id="salary"
                 type="text"
@@ -675,8 +677,9 @@
                 {/if}
               {:else}
                 <div class="mt-4">
-                  <label for="tax-rate" class={labelClass}>{copy.taxRate}</label
-                  >
+                  <label for="tax-rate" class={labelClass}>
+                    {copy.taxRate}
+                  </label>
                   <div class="relative">
                     <input
                       id="tax-rate"
@@ -691,8 +694,10 @@
                     />
                     <span
                       class="absolute inset-y-0 right-3 flex items-center text-slate-500 dark:text-slate-400"
-                      aria-hidden="true">%</span
+                      aria-hidden="true"
                     >
+                      %
+                    </span>
                   </div>
                   <p
                     id="tax-rate-help"
@@ -889,8 +894,10 @@
             <div class="relative">
               <span
                 class="absolute inset-y-0 left-3 flex items-center text-slate-500 dark:text-slate-400"
-                aria-hidden="true">€</span
+                aria-hidden="true"
               >
+                €
+              </span>
               <input
                 id="yearly"
                 type="text"
